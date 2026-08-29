@@ -2,6 +2,11 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TecnoGasHogar.Models
 {
+    /// <summary>
+/// Representa una solicitud de servicio técnico registrada por un cliente de TecnoGas Hogar.
+/// Persistida en SQLite mediante Entity Framework Core.
+/// </summary>
+
     public class SolicitudServicio
     {
         public int Id { get; set; }
