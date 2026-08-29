@@ -1,0 +1,48 @@
+@model SolicitudServicio
+@{
+    ViewData["Title"] = "Nueva solicitud";
+}
+
+<h1>Registrar nueva solicitud</h1>
+
+<form asp-action="Create" method="post" class="form">
+    <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+
+    <div class="form-group">
+        <label asp-for="Cliente"></label>
+        <input asp-for="Cliente" class="form-control" placeholder="Nombre del cliente" />
+        <span asp-validation-for="Cliente" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Telefono"></label>
+        <input asp-for="Telefono" class="form-control" placeholder="Ej. 987654321" />
+        <span asp-validation-for="Telefono" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Distrito"></label>
+        <input asp-for="Distrito" class="form-control" placeholder="Ej. Cono Norte, Arequipa" />
+        <span asp-validation-for="Distrito" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="TipoServicio"></label>
+        <select asp-for="TipoServicio" class="form-control">
+            <option value="">-- Seleccione --</option>
+            <option value="Instalación">Instalación</option>
+            <option value="Mantenimiento">Mantenimiento</option>
+            <option value="Revisión">Revisión</option>
+            <option value="Fuga">Fuga</option>
+        </select>
+        <span asp-validation-for="TipoServicio" class="field-error"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Descripcion"></label>
+        <textarea asp-for="Descripcion" class="form-control" rows="3" placeholder="Detalle del problema (opcional)"></textarea>
+    </div>
+
+    <button type="submit" class="btn">Guardar solicitud</button>
+    <a class="btn btn-secondary" href="/Solicitudes">Cancelar</a>
+</form>
