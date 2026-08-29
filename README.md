@@ -1,6 +1,8 @@
 # TecnoGas Hogar — Portal de Solicitudes de Servicio Técnico
 
-Prototipo de aplicación web MVC en **.NET 10 / C#** con **Entity Framework Core + SQLite**, control de versiones con **Git/GitHub** (ramas + Pull Requests) y despliegue en **Render** (con **Docker**).
+Prototipo de aplicación web MVC en **.NET 8 / C#** con **Entity Framework Core + SQLite**, control de versiones con **Git/GitHub** (ramas + Pull Requests) y despliegue en **Render** (con **Docker**).
+
+> Ajustado a .NET 8 LTS. Las migraciones de EF Core no vienen incluidas en el repositorio a propósito: se generan localmente con `dotnet ef migrations add InitialCreate` (paso 4 de la guía) para asegurar compatibilidad exacta con la versión de SDK y paquetes instalados en tu máquina.
 
 Repositorio: `evaluacion20262`
 
