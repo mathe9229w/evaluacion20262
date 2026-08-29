@@ -6,7 +6,6 @@ namespace TecnoGasHogar.Models
 /// Representa una solicitud de servicio técnico registrada por un cliente de TecnoGas Hogar.
 /// Persistida en SQLite mediante Entity Framework Core.
 /// </summary>
-public class SolicitudServicio
 
     public class SolicitudServicio
     {
