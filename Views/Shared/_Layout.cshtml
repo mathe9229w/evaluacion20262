@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - TecnoGas Hogar</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="brand" href="/">TecnoGas Hogar</a>
+            <a href="/Solicitudes">Listado</a>
+            <a href="/Solicitudes/Create">Nueva solicitud</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        @RenderBody()
+    </main>
+
+    <footer>
+        <p>TecnoGas Hogar &copy; 2026 — Evaluación Continua 1</p>
+    </footer>
+</body>
+</html>
