@@ -1,0 +1,48 @@
+@model IEnumerable<SolicitudServicio>
+@{
+    ViewData["Title"] = "Listado de solicitudes";
+}
+
+<h1>Solicitudes registradas</h1>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert-success">@TempData["Mensaje"]</div>
+}
+
+<a class="btn" href="/Solicitudes/Create">+ Nueva solicitud</a>
+
+@if (!Model.Any())
+{
+    <p class="empty-state">Aún no hay solicitudes registradas.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Cliente</th>
+                <th>Teléfono</th>
+                <th>Distrito</th>
+                <th>Tipo de servicio</th>
+                <th>Descripción</th>
+                <th>Fecha de registro</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.Id</td>
+                    <td>@s.Cliente</td>
+                    <td>@s.Telefono</td>
+                    <td>@s.Distrito</td>
+                    <td>@s.TipoServicio</td>
+                    <td>@s.Descripcion</td>
+                    <td>@s.FechaRegistro.ToString("dd/MM/yyyy HH:mm")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
